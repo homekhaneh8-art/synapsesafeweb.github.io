@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Synapse SafeWeb</title>
+  <style>
+    /* Cosmic gradient background */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #2FA4E6, #6A00FF, #FF00C8);
+      background-size: 600% 600%;
+      animation: gradientShift 20s ease infinite;
+      color: #EAF3F9;
+      text-align: center;
+    }
+    @keyframes gradientShift {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    /* Glassy search box */
+    .search-box {
+      margin-top: 15vh;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      padding: 20px;
+      width: 60%;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      backdrop-filter: blur(12px);
+    }
+    .search-box input {
+      width: 80%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 16px;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+    }
+    .search-box button {
+      padding: 12px 20px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #2FA4E6;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .search-box button:hover {
+      background: #00B8D4;
+    }
+
+    /* Footer links */
+    footer {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 14px;
+      color: rgba(255,255,255,0.7);
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌐 Synapse SafeWeb</h1>
+  <p>The mythic gateway to safe, expressive browsing.</p>
+
+  <div class="search-box">
+    <form action="https://www.google.com/search" method="get">
+      <input type="text" name="q" placeholder="Search the web with Synapse...">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <footer>
+    <a href="#">About Synapse</a>
+    <a href="#">Privacy Rituals</a>
+    <a href="#">Audit Console</a>
+  </footer>
+</body>
+</html>
